@@ -1,5 +1,5 @@
 [versions]
-sykepengerGradlePlugins = "20261129.0010"
+sykepengerGradlePlugins = "20261201.2040"
 
 [libraries]
 flyway-postgresql = "org.flywaydb:flyway-database-postgresql:13.13.0"
